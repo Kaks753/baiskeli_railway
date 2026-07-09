@@ -12,7 +12,7 @@ from db_config import DB_PATH, get_connection
 
 
 def init_db():
-    schema_path = os.path.join(os.path.dirname(os.path.abspath(__file__)), "schema.sql")
+    schema_path = os.path.join(os.path.dirname(os.path.abspath(__file__)), "Infrastructure", "schema.sql")
 
     conn = get_connection()
 
